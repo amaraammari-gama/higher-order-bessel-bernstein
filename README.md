@@ -28,8 +28,8 @@ This repository provides a self-contained Python implementation that reproduces:
 
 ## Repository Contents
 
-- `reproduce_results.py` --- standalone Python script reproducing all tables, figures, and interval-arithmetic certifications.
-- `reproduce_results.ipynb` --- Google Colab / Jupyter notebook version.
+- `Higher_order_Taylor_Bessel_kernels_reproduce_results.py` --- standalone Python script reproducing all tables, figures, and interval-arithmetic certifications.
+- `Higher_order_Taylor_Bessel_kernels_reproduce_results.ipynb` --- Google Colab / Jupyter notebook version.
 - `requirements.txt` --- Python package dependencies.
 - `LICENSE` --- MIT License.
 
