@@ -3,17 +3,19 @@ message: "If you use this software or data, please cite it using these metadata.
 type: software
 title: "Higher-Order Fourier–Bessel Bernstein Inequalities: Reproducibility Code"
 authors:
-- family-names: "Ammari"
-  given-names: "Amara"
+  - family-names: "Ammari"
+    given-names: "Amara"
+    affiliation: "Research Laboratory GAMA (LR21ES10), Faculty of Sciences of Bizerte, University of Carthage"
+    email: "amara.ammari@fsb.ucar.tn"
 repository-code: "https://github.com/amaraammari-gama/higher-order-bessel-bernstein"
 license: MIT
 version: "1.0.0"
-date-released: 2026-12-25
+date-released: "2026-12-25"
 keywords:
-- "Bessel operator"
-- "Fourier-Bessel transform"
-- "Bernstein inequality"
-- "Riesz-Boas formula"
-- "Markov decomposition"
-- "Paley-Wiener spaces"
-- "Krein factorization"
+  - "Bessel operator"
+  - "Fourier-Bessel transform"
+  - "Bernstein inequality"
+  - "Riesz-Boas formula"
+  - "Markov decomposition"
+  - "Paley-Wiener spaces"
+  - "Krein factorization"
