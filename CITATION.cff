@@ -5,7 +5,6 @@ title: "Higher-Order Fourier–Bessel Bernstein Inequalities: Reproducibility Co
 authors:
   - family-names: "Ammari"
     given-names: "Amara"
-    orcid: "https://orcid.org/0009-0009-3959-2430"
     affiliation: "Research Laboratory GAMA (LR21ES10), Faculty of Sciences of Bizerte, University of Carthage"
     email: "amara.ammari@fsb.ucar.tn"
 repository-code: "https://github.com/amaraammari-gama/higher-order-bessel-bernstein"
