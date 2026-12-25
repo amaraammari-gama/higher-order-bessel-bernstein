@@ -186,8 +186,8 @@ The analytic proofs of the manuscript remain independent of these computations.
 
 ## 7. Citation
 
-When using this code, please cite the associated manuscript and software archive:
+When using this code, please cite the associated manuscript and archived software release:
 
-> Amara Ammari, *Higher-Order Fourier–Bessel Bernstein Inequalities: Positive Riesz–Boas Representations and Strict $L^1$ Improvement*, [manuscript/preprint details to be added].
+> Amara Ammari, *Higher-Order Fourier–Bessel Bernstein Inequalities: Positive Riesz–Boas Representations and Strict $L^1$ Improvement* (manuscript/preprint details to be added).
 
-For reproducibility, please cite the archived release used in your computations (Zenodo DOI to be added upon release `v1.0.0`).
+> Amara Ammari (2026), *Higher-Order Fourier–Bessel Bernstein Inequalities: Reproducibility Code* (v1.0.0), Zenodo, DOI: [10.5281/zenodo.25641305](https://doi.org/10.5281/zenodo.25641305).
