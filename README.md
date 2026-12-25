@@ -1,7 +1,6 @@
 # Higher-Order Fourier–Bessel Bernstein Inequalities: Reproducibility Code
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/amaraammari-gama/higher-order-bessel-bernstein/blob/main/Higher_order_Taylor_Bessel_kernels_reproduce_results.ipynb)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--3959--2430-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-3959-2430)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/amaraammari-gama/higher-order-bessel-bernstein/blob/main/Higher_order_Taylor_Bessel_kernels_reproduce_results.ipynb)[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--3959--2430-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-3959-2430)
 <!-- Collez ici le badge DOI Zenodo après publication de la Release v1.0.0 -->
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641305.svg)](https://doi.org/10.5281/zenodo.25641305)
 Supplementary code for the manuscript:
