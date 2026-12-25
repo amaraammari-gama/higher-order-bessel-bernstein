@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it using these metadata."
 type: software
-title: "Code and Numerical Verification for Higher-Order Bessel Bernstein Inequalities"
+title: "Higher-Order Fourier–Bessel Bernstein Inequalities: Reproducibility Code"
 authors:
   - family-names: "Ammari"
     given-names: "Amara"
     orcid: "https://orcid.org/0009-0009-3959-2430"
-    affiliation: "Faculté des Sciences de Bizerte, Université de Carthage"
+    affiliation: "Research Laboratory GAMA (LR21ES10), Faculty of Sciences of Bizerte, University of Carthage"
     email: "amara.ammari@fsb.ucar.tn"
-repository-code: "https://github.com/<votre-identifiant>/higher-order-bessel-bernstein"
+repository-code: "https://github.com/amaraammari-gama/higher-order-bessel-bernstein"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-25"
