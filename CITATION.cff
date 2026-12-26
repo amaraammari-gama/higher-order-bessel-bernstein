@@ -9,10 +9,10 @@ authors:
     affiliation: "Research Laboratory GAMA (LR21ES10), Faculty of Sciences of Bizerte, University of Carthage, Tunisia"
     email: "amara.ammari@fsb.ucar.tn"
 repository-code: "https://github.com/amaraammari-gama/higher-order-bessel-bernstein"
-doi: "10.5281/zenodo.25641305"
+doi: "10.5281/zenodo.25641304"
 license: MIT
-version: "1.0.0"
-date-released: "2026-12-25"
+version: "1.0.1"
+date-released: "2026-12-26"
 abstract: >-
   Self-contained Python reproducibility code and synchronized Jupyter/Google
   Colab notebook accompanying the manuscript "Higher-Order Fourier-Bessel
