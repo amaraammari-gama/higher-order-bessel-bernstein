@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/amaraammari-gama/higher-order-bessel-bernstein/blob/main/Higher_order_Taylor_Bessel_kernels_reproduce_results.ipynb)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--3959--2430-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-3959-2430)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641305.svg)](https://doi.org/10.5281/zenodo.25641305)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641304.svg)](https://doi.org/10.5281/zenodo.25641305)
 
 Supplementary code for the manuscript:
 
@@ -195,4 +195,4 @@ When using this code, please cite the associated manuscript and archived softwar
 
 > Amara Ammari, *Higher-Order Fourier–Bessel Bernstein Inequalities: Positive Riesz–Boas Representations and Strict $L^1$ Improvement* (manuscript/preprint details to be added).
 
-> Amara Ammari (2026), *Higher-Order Fourier–Bessel Bernstein Inequalities: Reproducibility Code* (v1.0.0), Zenodo, DOI: [10.5281/zenodo.25641305](https://doi.org/10.5281/zenodo.25641305).
+> Amara Ammari (2026), *Higher-Order Fourier–Bessel Bernstein Inequalities: Reproducibility Code* (v1.0.1), Zenodo, DOI: [10.5281/zenodo.25641304](https://doi.org/10.5281/zenodo.25641305).
