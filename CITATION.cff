@@ -1,18 +1,26 @@
 cff-version: 1.2.0
-message: "If you use this software or data, please cite it using these metadata."
+message: "If you use this software, please cite it using these metadata."
 type: software
 title: "Higher-Order Fourier–Bessel Bernstein Inequalities: Reproducibility Code"
 authors:
   - family-names: "Ammari"
     given-names: "Amara"
     orcid: "https://orcid.org/0009-0009-3959-2430"
-    affiliation: "Research Laboratory GAMA (LR21ES10), Faculty of Sciences of Bizerte, University of Carthage"
+    affiliation: "Research Laboratory GAMA (LR21ES10), Faculty of Sciences of Bizerte, University of Carthage, Tunisia"
     email: "amara.ammari@fsb.ucar.tn"
 repository-code: "https://github.com/amaraammari-gama/higher-order-bessel-bernstein"
 doi: "10.5281/zenodo.25641305"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-25"
+abstract: >-
+  Self-contained Python reproducibility code and synchronized Jupyter/Google
+  Colab notebook accompanying the manuscript "Higher-Order Fourier-Bessel
+  Bernstein Inequalities: Positive Riesz-Boas Representations and Strict L^1
+  Improvement". Performs theoretical identity and analytical remark checks,
+  40-digit outward-rounded interval-arithmetic certifications (mpmath.iv),
+  Tables 1-3, Figures 1-3 (PDF, PNG, EPS), and exports a complete verification
+  transcript (reproducibility_log.txt).
 keywords:
   - "Bessel operator"
   - "Fourier-Bessel transform"
@@ -21,3 +29,4 @@ keywords:
   - "Markov decomposition"
   - "Paley-Wiener spaces"
   - "Krein factorization"
+  - "interval arithmetic"
